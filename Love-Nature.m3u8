@@ -12,4 +12,10 @@ http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
 http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
 #EXTINF:8.000
 http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
-#EXT-X-ENDLIST
+# Segmen semasa yang sedang dirakam/dimuat naik (Segmen 101)
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151",INDEPENDENT=YES
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
+
+# Petunjuk untuk pemain media memuat turun bahagian seterusnya lebih awal
+#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
