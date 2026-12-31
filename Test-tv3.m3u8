@@ -1,0 +1,21 @@
+#EXTM3U
+#EXT-X-VERSION:10
+#EXT-X-ALLOW-CACHE:YES
+#EXT-X-TARGETDURATION:10
+#EXT-X-MEDIA-SEQUENCE:1
+#EXT-X-PROGRAM-DATE-TIME:2026-12-30T06:10:00Z
+#EXTINF:10.000000,
+http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436
+#EXTINF:10.000000,
+http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436
+#EXTINF:10.000000,
+http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436
+#EXTINF:10.000000,
+http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436
+# Segmen semasa yang sedang dirakam/dimuat naik (Segmen 101)
+#EXT-X-PART:DURATION=0.500,URI="http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436",INDEPENDENT=YES
+#EXT-X-PART:DURATION=0.500,URI="http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436"
+#EXT-X-PART:DURATION=0.500,URI="http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436"
+
+# Petunjuk untuk pemain media memuat turun bahagian seterusnya lebih awal
+#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://31.42.176.223:80/live.ts?channelId=93776&uid=757&deviceMac=00:1A:79:04:55:C4&hlsid=565436"
