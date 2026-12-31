@@ -16,5 +16,5 @@ http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757
 http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757
 
 # Petunjuk untuk pemain media memuat turun bahagian seterusnya lebih awal
-#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757"
+#EXT-X-PART:DURATION=0.500,URI="http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
 #EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757"
