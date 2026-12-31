@@ -6,12 +6,12 @@
 #EXT-X-PROGRAM-DATE-TIME:2026-12-30T06:10:00Z
 #EXTINF:7.920,
 http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
-#EXTINF:8.000
-http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
+#EXTINF:8.000,
+http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757
 # Segmen semasa yang sedang dirakam/dimuat naik (Segmen 101)
-#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151",INDEPENDENT=YES
+#EXT-X-PART:DURATION=0.500,URI="http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
 #EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
 #EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
 
 # Petunjuk untuk pemain media memuat turun bahagian seterusnya lebih awal
-#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
+#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://31.42.176.223:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757"
