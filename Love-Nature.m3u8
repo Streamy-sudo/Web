@@ -4,14 +4,14 @@
 #EXT-X-MEDIA-SEQUENCE:21457
 #EXT-X-PROGRAM-DATE-TIME:2026-12-30T06:10:00Z
 #EXTINF:2.000,
-http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
+http://tv.cloudcdn.me/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151
 # Segmen semasa yang sedang dirakam/dimuat naik (Segmen 101)
-#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
-#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
-#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me/live/00:1A:79:1F:2E:5A/132151/133095.ts?uid=132151"
 #EXTINF:2.000,
-http://tv.cloudcdn.me:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757
+http://tv.cloudcdn.me/live/00:1A:79:04:55:C4/757/133095.ts?uid=757
 
 # Petunjuk untuk pemain media memuat turun bahagian seterusnya lebih awal
-#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
-#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://tv.cloudcdn.me:80/live/00:1A:79:04:55:C4/757/133095.ts?uid=757"
+#EXT-X-PART:DURATION=0.500,URI="http://tv.cloudcdn.me/live/00:1A:79:04:55:C4/757/133095.ts?uid=757",INDEPENDENT=YES
+#EXT-X-PRELOAD-HINT:TYPE=PART,URI="http://tv.cloudcdn.me/live/00:1A:79:04:55:C4/757/133095.ts?uid=757"
